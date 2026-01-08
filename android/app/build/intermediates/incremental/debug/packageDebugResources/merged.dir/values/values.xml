@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="react_native_dev_server_port">8081</integer>
+    <string name="app_name">syllentapp</string>
+    <string name="react_native_dev_server_ip" translatable="false">10.212.129.107</string>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+
+        <item name="colorPrimary">#0A84FF</item>
+        <item name="colorPrimaryDark">#0060DF</item>
+        <item name="colorAccent">#0A84FF</item>
+    </style>
+    <style name="Base_BizBundle_Theme" parent="AppTheme">
+        
+        
+        <item name="status_font_color">@color/status_font_color</item>
+        <item name="status_bg_color">@color/status_bg_color</item>
+    </style>
+</resources>

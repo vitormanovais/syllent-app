@@ -1,0 +1,6 @@
+ //android/sdk/tuya-sdk/6.11.0/DeviceDetailBizBundle/dependencies.txt
+ 
+ dependencies { 
+    api enforcedPlatform("com.thingclips.smart:thingsmart-BizBundlesBom:6.11.0")
+    implementation 'com.thingclips.smart:thingsmart-bizbundle-panelmore'
+ }

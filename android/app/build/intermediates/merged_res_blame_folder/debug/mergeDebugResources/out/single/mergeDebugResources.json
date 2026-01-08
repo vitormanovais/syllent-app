@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.syllent.connectdev.app-main-126:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-hdpi_ic_launcher_background.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-hdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/drawable_rn_edit_text_material.xml.flat",
+        "source": "com.syllent.connectdev.app-main-126:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xhdpi_ic_launcher_background.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xhdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxhdpi_ic_launcher_background.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxhdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxxhdpi_ic_launcher_background.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxxhdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-mdpi_ic_launcher_background.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-mdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.syllent.connectdev.app-debug-124:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.syllent.connectdev.app-main-126:/mipmap-mdpi/ic_launcher_round.webp"
+    }
+]

@@ -1,0 +1,1 @@
+{"moduleMap":{"com.thingclips.smart.mlkit.qrcode.MLKitModuleApp":["scan_qrcode"]},"serviceMap":{"com.thingclips.smart.multimedia.qrcode.api.ScanQRCodeService":"com.thingclips.smart.mlkit.qrcode.ScanQRCodeServiceImpl"}}

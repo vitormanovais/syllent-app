@@ -1,0 +1,99 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+apply plugin: 'com.facebook.react'
+
+react {
+    autolinkLibrariesWithApp()
+}
+
+def enableProguardInReleaseBuilds = false
+def jscFlavor = 'io.github.react-native-community:jsc-android:2026004.+'
+
+android {
+    ndkVersion rootProject.ext.ndkVersion
+    buildToolsVersion rootProject.ext.buildToolsVersion
+    compileSdk rootProject.ext.compileSdkVersion
+
+    namespace 'com.syllent.connectdev'
+
+    defaultConfig {
+        applicationId 'com.syllent.connectdev'
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName '1.0'
+
+        // ✅ Correção do erro do AAPT2 (Tuya BizBundle strings em vários idiomas):
+        // mantém somente os resources que você quer empacotar
+        resConfigs "en", "pt-rBR"
+
+        ndk {
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+        }
+    }
+
+    packagingOptions {
+        pickFirst 'lib/*/liblog.so'
+        pickFirst 'lib/*/libc++_shared.so'
+        pickFirst 'lib/*/libyuv.so'
+        pickFirst 'lib/*/libopenh264.so'
+        pickFirst 'lib/*/libv8wrapper.so'
+        pickFirst 'lib/*/libv8android.so'
+        exclude 'META-INF/INDEX.LIST'
+    }
+
+    lintOptions {
+        abortOnError false
+    }
+
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file('debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled enableProguardInReleaseBuilds
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    // The version of react-native is set by the React Native Gradle Plugin
+    implementation('com.facebook.react:react-android')
+
+    // ⚠️ Se você NÃO usa AAR local em android/app/libs, recomendo REMOVER esta linha
+    // para evitar duplicar dependências / resources da Tuya.
+    implementation fileTree(dir: 'libs', include: ['*.aar'])
+
+    if (hermesEnabled.toBoolean()) {
+        implementation('com.facebook.react:hermes-android')
+    } else {
+        implementation jscFlavor
+    }
+
+    implementation 'com.alibaba:fastjson:1.1.67.android'
+    implementation 'com.squareup.okhttp3:okhttp-urlconnection:3.14.9'
+
+    api enforcedPlatform("com.thingclips.smart:thingsmart-BizBundlesBom:$rootProject.ext.tuyaBizBomVersion")
+
+    api "com.thingclips.smart:thingsmart:$rootProject.ext.tuyaSdkVersion"
+
+    implementation "com.thingclips.smart:thingsmart-bizbundle-device_activator"
+    implementation "com.thingclips.smart:thingsmart-bizbundle-qrcode_mlkit"
+    implementation "com.thingclips.smart:thingsmart-bizbundle-initializer"
+}

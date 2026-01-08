@@ -1,0 +1,16 @@
+{
+  "definition":[
+    {
+      "metaKey":"is_activator_ble_template_support",
+      "type":"Boolean",
+      "nameZh":"enable activator auto search BLE template",
+      "nameEn":"enable activator auto search BLE template",
+      "os":"1",
+      "dynamic":false,
+      "module":0,
+      "sysModule":"activator",
+      "defaultValue":"false",
+      "extra":{}
+    }
+  ]
+}

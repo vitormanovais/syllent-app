@@ -1,0 +1,1 @@
+{"serviceMap":{"com.thingclips.utilscore.pipeline.start.api.CustomPipelineStartService":"com.thingclips.smart.initializer.custompipeline.startPipelineServiceImpl"},"eventMap":{"event_user_agree_terms":[{"name":"com.thingclips.smart.initializer.custompipeline.UserAgreePiplineTask","thread":false}]}}

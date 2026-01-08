@@ -1,0 +1,52 @@
+buildscript {
+    ext {
+        buildToolsVersion = '34.0.0'
+        minSdkVersion = 24
+        compileSdkVersion = 34
+        targetSdkVersion = 34
+        ndkVersion = '27.1.12297006'
+        kotlinVersion = '2.1.20'
+        tuyaSdkVersion = '6.11.1'
+        tuyaExpansionSdkVersion = '6.11.1'
+        tuyaBizBomVersion = '6.11.1'
+    }
+    repositories {
+        maven { url 'https://maven-other.tuya.com/repository/maven-releases/' }
+        maven { url 'https://maven-other.tuya.com/repository/maven-commercia-lreleases/' }
+        maven { url 'https://jitpack.io' }
+        google()
+        mavenCentral()
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://maven-other.tuya.com/repository/maven-snapshots/' }
+        maven { url 'https://developer.huawei.com/repo/' }
+    }
+    dependencies {
+        classpath('com.android.tools.build:gradle')
+        classpath('com.facebook.react:react-native-gradle-plugin')
+        classpath('org.jetbrains.kotlin:kotlin-gradle-plugin')
+    }
+}
+
+allprojects {
+    repositories {
+        maven { url 'https://maven-other.tuya.com/repository/maven-releases/' }
+        maven { url 'https://maven-other.tuya.com/repository/maven-commercial-releases/' }
+        maven { url 'https://jitpack.io' }
+        google()
+        mavenCentral()
+        maven { url 'https://maven.aliyun.com/repository/public' }
+        maven { url 'https://maven-other.tuya.com/repository/maven-snapshots/' }
+        maven { url 'https://developer.huawei.com/repo/' }
+    }
+    configurations.all {
+        exclude group:'com.thingclips.android.module', module:'thingmodule-annotation'
+        exclude group:'com.thingclips.smart', module:'thingplugin-annotation'
+        // (opcionais iguais ao demo, se você quiser copiar 1:1)
+        exclude group:'com.thingclips.smart', module:'thingsmart-geofence-huawei'
+        exclude group:'com.thingclips.smart', module:'thingsmart-modularCampAnno'
+
+        resolutionStrategy.cacheChangingModulesFor 0, 'seconds'
+    }
+}
+
+apply plugin: 'com.facebook.react.rootproject'

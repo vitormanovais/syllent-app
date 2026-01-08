@@ -1,0 +1,804 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.syllent.connectdev"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:4:3-65
+11-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:4:20-62
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:5:3-77
+12-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:5:20-74
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:6:3-79
+13-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:6:20-76
+14    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+14-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:7:3-74
+14-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:7:20-71
+15    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+15-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:8:3-74
+15-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:8:20-71
+16    <uses-permission android:name="android.permission.BLUETOOTH" />
+16-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:9:3-66
+16-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:9:20-63
+17    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+17-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:10:3-72
+17-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:10:20-69
+18    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+18-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:11:3-75
+18-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:11:20-72
+19    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+19-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:10:5-79
+19-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:10:22-76
+20    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+20-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:11:5-79
+20-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:11:22-76
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+21-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:13:5-77
+21-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:13:22-74
+22    <uses-permission
+22-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:14:5-16:36
+23        android:name="android.permission.WAKE_LOCK"
+23-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:15:9-52
+24        android:required="false" />
+24-->[com.thingclips.smart:thingsmart:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/c57c0c2191a8fccf538e0560e598bf5f/transformed/thingsmart-6.11.1/AndroidManifest.xml:16:9-33
+25    <!--
+26    This manifest file is used only by Gradle to configure debug-only capabilities
+27    for React Native Apps.
+28    -->
+29    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+29-->[com.facebook.react:react-android:0.82.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1e84847373c8b60ddb3f088099977c2a/transformed/react-android-0.82.1-debug/AndroidManifest.xml:16:5-78
+29-->[com.facebook.react:react-android:0.82.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1e84847373c8b60ddb3f088099977c2a/transformed/react-android-0.82.1-debug/AndroidManifest.xml:16:22-75
+30
+31    <permission
+31-->[androidx.core:core:1.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/280710d957d25bba2218e54f3012806d/transformed/core-1.16.0/AndroidManifest.xml:22:5-24:47
+32        android:name="com.syllent.connectdev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+32-->[androidx.core:core:1.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/280710d957d25bba2218e54f3012806d/transformed/core-1.16.0/AndroidManifest.xml:23:9-81
+33        android:protectionLevel="signature" />
+33-->[androidx.core:core:1.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/280710d957d25bba2218e54f3012806d/transformed/core-1.16.0/AndroidManifest.xml:24:9-44
+34
+35    <uses-permission android:name="com.syllent.connectdev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> -->
+35-->[androidx.core:core:1.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/280710d957d25bba2218e54f3012806d/transformed/core-1.16.0/AndroidManifest.xml:26:5-97
+35-->[androidx.core:core:1.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/280710d957d25bba2218e54f3012806d/transformed/core-1.16.0/AndroidManifest.xml:26:22-94
+36    <!-- <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> -->
+37    <uses-feature
+37-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:13:5-15:36
+38        android:name="android.hardware.bluetooth_le"
+38-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:14:9-53
+39        android:required="false" />
+39-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:15:9-33
+40
+41    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+41-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:9:5-76
+41-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:9:22-73
+42    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+42-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:10:5-73
+42-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:10:22-70
+43    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+43-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:10:5-86
+43-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:10:22-83
+44    <uses-permission android:name="android.permission.VIBRATE" />
+44-->[com.thingclips.smart:thingsmart-home-api:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/fcded2e5a8ed9595e05b9331fd4e2f37/transformed/thingsmart-home-api-6.4.0/AndroidManifest.xml:7:5-66
+44-->[com.thingclips.smart:thingsmart-home-api:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/fcded2e5a8ed9595e05b9331fd4e2f37/transformed/thingsmart-home-api-6.4.0/AndroidManifest.xml:7:22-63
+45    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+45-->[com.thingclips.smart:thingsmart-picture:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/4d2bdeb0ccc653969dc046b993af4ea8/transformed/thingsmart-picture-6.4.0/AndroidManifest.xml:7:5-72
+45-->[com.thingclips.smart:thingsmart-picture:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/4d2bdeb0ccc653969dc046b993af4ea8/transformed/thingsmart-picture-6.4.0/AndroidManifest.xml:7:22-69
+46    <uses-permission android:name="android.permission.CAMERA" />
+46-->[com.thingclips.smart:thingsmart-qrcode-api:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/48c3141eefa39b6f7faca511b02e1095/transformed/thingsmart-qrcode-api-6.7.0/AndroidManifest.xml:10:5-65
+46-->[com.thingclips.smart:thingsmart-qrcode-api:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/48c3141eefa39b6f7faca511b02e1095/transformed/thingsmart-qrcode-api-6.7.0/AndroidManifest.xml:10:22-62
+47
+48    <application
+49        android:name="com.syllent.connectdev.MainApplication"
+49-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:14:5-36
+50        android:allowBackup="false"
+50-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:18:5-32
+51        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+51-->[androidx.core:core:1.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/280710d957d25bba2218e54f3012806d/transformed/core-1.16.0/AndroidManifest.xml:28:18-86
+52        android:debuggable="true"
+53        android:extractNativeLibs="false"
+54        android:icon="@mipmap/ic_launcher"
+54-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:16:5-39
+55        android:label="@string/app_name"
+55-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:15:5-37
+56        android:roundIcon="@mipmap/ic_launcher_round"
+56-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:17:5-50
+57        android:supportsRtl="true"
+57-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:21:5-31
+58        android:theme="@style/AppTheme"
+58-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:19:5-36
+59        android:usesCleartextTraffic="true" >
+59-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:20:5-59
+60        <meta-data
+60-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:24:5-26:46
+61            android:name="THING_SMART_APPKEY"
+61-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:25:7-40
+62            android:value="puctaw54epemuetxm4j5" />
+62-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:26:7-43
+63        <meta-data
+63-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:28:5-30:58
+64            android:name="THING_SMART_SECRET"
+64-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:29:7-40
+65            android:value="ghfuvprrq5f39rwwcr4jhetgqgsxuusg" />
+65-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:30:7-55
+66
+67        <!-- UI do pareamento -->
+68        <activity
+68-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:33:5-36:53
+69            android:name="com.thingclips.smart.activator.plug.mesosphere.ui.DeviceActivatorActivity"
+69-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:34:7-95
+70            android:exported="false"
+70-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:35:7-31
+71            android:theme="@style/Base_BizBundle_Theme" />
+71-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:36:7-50
+72        <activity
+72-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:38:5-51:16
+73            android:name="com.syllent.connectdev.MainActivity"
+73-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:39:7-35
+74            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+74-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:41:7-116
+75            android:exported="true"
+75-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:44:7-30
+76            android:label="@string/app_name"
+76-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:40:7-39
+77            android:launchMode="singleTask"
+77-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:42:7-38
+78            android:windowSoftInputMode="adjustResize" >
+78-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:43:7-49
+79            <intent-filter>
+79-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:46:7-49:23
+80                <action android:name="android.intent.action.MAIN" />
+80-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:47:9-61
+80-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:47:17-58
+81
+82                <category android:name="android.intent.category.LAUNCHER" />
+82-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:48:9-69
+82-->/Users/vitornovais/Projects/gx2/syllentapp/android/app/src/main/AndroidManifest.xml:48:19-66
+83            </intent-filter>
+84        </activity>
+85        <activity
+85-->[com.facebook.react:react-android:0.82.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1e84847373c8b60ddb3f088099977c2a/transformed/react-android-0.82.1-debug/AndroidManifest.xml:19:9-21:40
+86            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+86-->[com.facebook.react:react-android:0.82.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1e84847373c8b60ddb3f088099977c2a/transformed/react-android-0.82.1-debug/AndroidManifest.xml:20:13-77
+87            android:exported="false" />
+87-->[com.facebook.react:react-android:0.82.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1e84847373c8b60ddb3f088099977c2a/transformed/react-android-0.82.1-debug/AndroidManifest.xml:21:13-37
+88        <activity
+88-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:10:9-17:59
+89            android:name="com.thingclips.smart.mlkit.qrcode.activity.CaptureActivity"
+89-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:11:13-86
+90            android:configChanges="orientation|keyboardHidden"
+90-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:12:13-63
+91            android:exported="false"
+91-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:13:13-37
+92            android:launchMode="singleTask"
+92-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:14:13-44
+93            android:screenOrientation="portrait"
+93-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:15:13-49
+94            android:theme="@style/Thing.QRCode.FullScreen"
+94-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:16:13-59
+95            android:windowSoftInputMode="adjustNothing" />
+95-->[com.thingclips.smart:thingsmart-qrcode-mlkit:6.7.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1803a42c96ffa15f190cb4ae1e1888d6/transformed/thingsmart-qrcode-mlkit-6.7.0/AndroidManifest.xml:17:13-56
+96
+97        <service
+97-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/02dd5f71ec315b0fa9016148c6c168a9/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:9:9-15:19
+98            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+98-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/02dd5f71ec315b0fa9016148c6c168a9/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:10:13-91
+99            android:directBootAware="true"
+99-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:17:13-43
+100            android:exported="false" >
+100-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/02dd5f71ec315b0fa9016148c6c168a9/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:11:13-37
+101            <meta-data
+101-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/02dd5f71ec315b0fa9016148c6c168a9/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:12:13-14:85
+102                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+102-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/02dd5f71ec315b0fa9016148c6c168a9/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:13:17-120
+103                android:value="com.google.firebase.components.ComponentRegistrar" />
+103-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/02dd5f71ec315b0fa9016148c6c168a9/transformed/play-services-mlkit-barcode-scanning-18.3.1/AndroidManifest.xml:14:17-82
+104            <meta-data
+104-->[com.google.mlkit:vision-common:17.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/58c24a4bc141b8666064ca13cf6a8336/transformed/vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+105                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+105-->[com.google.mlkit:vision-common:17.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/58c24a4bc141b8666064ca13cf6a8336/transformed/vision-common-17.3.0/AndroidManifest.xml:13:17-124
+106                android:value="com.google.firebase.components.ComponentRegistrar" />
+106-->[com.google.mlkit:vision-common:17.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/58c24a4bc141b8666064ca13cf6a8336/transformed/vision-common-17.3.0/AndroidManifest.xml:14:17-82
+107            <meta-data
+107-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:20:13-22:85
+108                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+108-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:21:17-120
+109                android:value="com.google.firebase.components.ComponentRegistrar" />
+109-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:22:17-82
+110        </service>
+111
+112        <provider
+112-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:9:9-13:38
+113            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+113-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:10:13-78
+114            android:authorities="com.syllent.connectdev.mlkitinitprovider"
+114-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:11:13-69
+115            android:exported="false"
+115-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:12:13-37
+116            android:initOrder="99" />
+116-->[com.google.mlkit:common:18.11.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a2d4bf1df2396d7e7ac2faa44fc3d67a/transformed/common-18.11.0/AndroidManifest.xml:13:13-35
+117
+118        <meta-data
+118-->[com.github.bumptech.glide:okhttp3-integration:4.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/572ac349a16afbc564cd015d392abf70/transformed/okhttp3-integration-4.16.0/AndroidManifest.xml:10:9-12:43
+119            android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+119-->[com.github.bumptech.glide:okhttp3-integration:4.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/572ac349a16afbc564cd015d392abf70/transformed/okhttp3-integration-4.16.0/AndroidManifest.xml:11:13-84
+120            android:value="GlideModule" />
+120-->[com.github.bumptech.glide:okhttp3-integration:4.16.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/572ac349a16afbc564cd015d392abf70/transformed/okhttp3-integration-4.16.0/AndroidManifest.xml:12:13-40
+121
+122        <activity
+122-->[com.google.android.gms:play-services-base:18.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cc2b45eff9cf975982373a5641061ed3/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:9-173
+123            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+123-->[com.google.android.gms:play-services-base:18.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cc2b45eff9cf975982373a5641061ed3/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:19-85
+124            android:exported="false"
+124-->[com.google.android.gms:play-services-base:18.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cc2b45eff9cf975982373a5641061ed3/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:146-170
+125            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+125-->[com.google.android.gms:play-services-base:18.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cc2b45eff9cf975982373a5641061ed3/transformed/play-services-base-18.5.0/AndroidManifest.xml:5:86-145
+126
+127        <meta-data
+127-->[com.google.android.gms:play-services-basement:18.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ffdb3113b79d79c8134668596b7286cf/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:9-122
+128            android:name="com.google.android.gms.version"
+128-->[com.google.android.gms:play-services-basement:18.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ffdb3113b79d79c8134668596b7286cf/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:20-65
+129            android:value="@integer/google_play_services_version" />
+129-->[com.google.android.gms:play-services-basement:18.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ffdb3113b79d79c8134668596b7286cf/transformed/play-services-basement-18.4.0/AndroidManifest.xml:6:66-119
+130
+131        <uses-library
+131-->[androidx.window:window:1.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/57f8570a56633655d9d9d49fe6581d0f/transformed/window-1.1.0/AndroidManifest.xml:23:9-25:40
+132            android:name="androidx.window.extensions"
+132-->[androidx.window:window:1.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/57f8570a56633655d9d9d49fe6581d0f/transformed/window-1.1.0/AndroidManifest.xml:24:13-54
+133            android:required="false" />
+133-->[androidx.window:window:1.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/57f8570a56633655d9d9d49fe6581d0f/transformed/window-1.1.0/AndroidManifest.xml:25:13-37
+134        <uses-library
+134-->[androidx.window:window:1.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/57f8570a56633655d9d9d49fe6581d0f/transformed/window-1.1.0/AndroidManifest.xml:26:9-28:40
+135            android:name="androidx.window.sidecar"
+135-->[androidx.window:window:1.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/57f8570a56633655d9d9d49fe6581d0f/transformed/window-1.1.0/AndroidManifest.xml:27:13-51
+136            android:required="false" />
+136-->[androidx.window:window:1.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/57f8570a56633655d9d9d49fe6581d0f/transformed/window-1.1.0/AndroidManifest.xml:28:13-37
+137
+138        <service
+138-->[androidx.camera:camera-camera2:1.2.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/87c31fe13c295fd5f52237b48cb2c935/transformed/camera-camera2-1.2.0/AndroidManifest.xml:24:9-33:19
+139            android:name="androidx.camera.core.impl.MetadataHolderService"
+139-->[androidx.camera:camera-camera2:1.2.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/87c31fe13c295fd5f52237b48cb2c935/transformed/camera-camera2-1.2.0/AndroidManifest.xml:25:13-75
+140            android:enabled="false"
+140-->[androidx.camera:camera-camera2:1.2.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/87c31fe13c295fd5f52237b48cb2c935/transformed/camera-camera2-1.2.0/AndroidManifest.xml:26:13-36
+141            android:exported="false" >
+141-->[androidx.camera:camera-camera2:1.2.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/87c31fe13c295fd5f52237b48cb2c935/transformed/camera-camera2-1.2.0/AndroidManifest.xml:27:13-37
+142            <meta-data
+142-->[androidx.camera:camera-camera2:1.2.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/87c31fe13c295fd5f52237b48cb2c935/transformed/camera-camera2-1.2.0/AndroidManifest.xml:30:13-32:89
+143                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+143-->[androidx.camera:camera-camera2:1.2.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/87c31fe13c295fd5f52237b48cb2c935/transformed/camera-camera2-1.2.0/AndroidManifest.xml:31:17-103
+144                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+144-->[androidx.camera:camera-camera2:1.2.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/87c31fe13c295fd5f52237b48cb2c935/transformed/camera-camera2-1.2.0/AndroidManifest.xml:32:17-86
+145        </service>
+146
+147        <provider
+147-->[androidx.emoji2:emoji2:1.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/bd6fcbe596ba2758f850f0f4e3527572/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+148            android:name="androidx.startup.InitializationProvider"
+148-->[androidx.emoji2:emoji2:1.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/bd6fcbe596ba2758f850f0f4e3527572/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+149            android:authorities="com.syllent.connectdev.androidx-startup"
+149-->[androidx.emoji2:emoji2:1.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/bd6fcbe596ba2758f850f0f4e3527572/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+150            android:exported="false" >
+150-->[androidx.emoji2:emoji2:1.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/bd6fcbe596ba2758f850f0f4e3527572/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+151            <meta-data
+151-->[androidx.emoji2:emoji2:1.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/bd6fcbe596ba2758f850f0f4e3527572/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+152                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+152-->[androidx.emoji2:emoji2:1.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/bd6fcbe596ba2758f850f0f4e3527572/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+153                android:value="androidx.startup" />
+153-->[androidx.emoji2:emoji2:1.3.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/bd6fcbe596ba2758f850f0f4e3527572/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+154            <meta-data
+154-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/9fa1d417ba5e6e47529251d40053c0a6/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+155                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+155-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/9fa1d417ba5e6e47529251d40053c0a6/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+156                android:value="androidx.startup" />
+156-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/9fa1d417ba5e6e47529251d40053c0a6/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+157            <meta-data
+157-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+158                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+158-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+159                android:value="androidx.startup" />
+159-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+160        </provider>
+161        <provider
+161-->[com.thingclips.smart:optimus:5.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a186e652ef75fad4fb9c3e673db0cd1d/transformed/optimus-5.1.0/AndroidManifest.xml:12:9-16:40
+162            android:name="com.thingclips.smart.optimus.sdk.ThingOptimusProvider"
+162-->[com.thingclips.smart:optimus:5.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a186e652ef75fad4fb9c3e673db0cd1d/transformed/optimus-5.1.0/AndroidManifest.xml:13:13-81
+163            android:authorities="com.syllent.connectdev.ThingOptimusProvider"
+163-->[com.thingclips.smart:optimus:5.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a186e652ef75fad4fb9c3e673db0cd1d/transformed/optimus-5.1.0/AndroidManifest.xml:14:13-72
+164            android:enabled="true"
+164-->[com.thingclips.smart:optimus:5.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a186e652ef75fad4fb9c3e673db0cd1d/transformed/optimus-5.1.0/AndroidManifest.xml:15:13-35
+165            android:exported="false" />
+165-->[com.thingclips.smart:optimus:5.1.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a186e652ef75fad4fb9c3e673db0cd1d/transformed/optimus-5.1.0/AndroidManifest.xml:16:13-37
+166
+167        <service android:name="com.thingclips.smart.mqtt.MqttService" />
+167-->[com.thingclips.smart:thingsmart-mqtt:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2eb9b287bb8cb7a5b3420abb1f0c422b/transformed/thingsmart-mqtt-6.11.1/AndroidManifest.xml:8:9-73
+167-->[com.thingclips.smart:thingsmart-mqtt:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2eb9b287bb8cb7a5b3420abb1f0c422b/transformed/thingsmart-mqtt-6.11.1/AndroidManifest.xml:8:18-70
+168
+169        <receiver
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+170            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+170-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+171            android:directBootAware="false"
+171-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+172            android:enabled="true"
+172-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+173            android:exported="true"
+173-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+174            android:permission="android.permission.DUMP" >
+174-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+175            <intent-filter>
+175-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+176                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+176-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+176-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+177            </intent-filter>
+178            <intent-filter>
+178-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+179                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+180            </intent-filter>
+181            <intent-filter>
+181-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+182                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+183            </intent-filter>
+184            <intent-filter>
+184-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+185                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+185-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+185-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/a949046c50ff101ed82c491188b218a7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+186            </intent-filter>
+187        </receiver>
+188
+189        <service
+189-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cdf3217c275609265da6e9a25638513f/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:29:9-35:19
+190            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+190-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cdf3217c275609265da6e9a25638513f/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:30:13-103
+191            android:exported="false" >
+191-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cdf3217c275609265da6e9a25638513f/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:31:13-37
+192            <meta-data
+192-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cdf3217c275609265da6e9a25638513f/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:32:13-34:39
+193                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+193-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cdf3217c275609265da6e9a25638513f/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:33:17-94
+194                android:value="cct" />
+194-->[com.google.android.datatransport:transport-backend-cct:2.3.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cdf3217c275609265da6e9a25638513f/transformed/transport-backend-cct-2.3.3/AndroidManifest.xml:34:17-36
+195        </service>
+196        <service
+196-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1097c5aff351413515fc6ac0aad61c41/transformed/transport-runtime-2.2.6/AndroidManifest.xml:26:9-30:19
+197            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+197-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1097c5aff351413515fc6ac0aad61c41/transformed/transport-runtime-2.2.6/AndroidManifest.xml:27:13-117
+198            android:exported="false"
+198-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1097c5aff351413515fc6ac0aad61c41/transformed/transport-runtime-2.2.6/AndroidManifest.xml:28:13-37
+199            android:permission="android.permission.BIND_JOB_SERVICE" >
+199-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1097c5aff351413515fc6ac0aad61c41/transformed/transport-runtime-2.2.6/AndroidManifest.xml:29:13-69
+200        </service>
+201
+202        <receiver
+202-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1097c5aff351413515fc6ac0aad61c41/transformed/transport-runtime-2.2.6/AndroidManifest.xml:32:9-34:40
+203            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+203-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1097c5aff351413515fc6ac0aad61c41/transformed/transport-runtime-2.2.6/AndroidManifest.xml:33:13-132
+204            android:exported="false" />
+204-->[com.google.android.datatransport:transport-runtime:2.2.6] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1097c5aff351413515fc6ac0aad61c41/transformed/transport-runtime-2.2.6/AndroidManifest.xml:34:13-37
+205
+206        <service android:name="com.thingclips.sdk.blelib.BluetoothService" />
+206-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:18:9-78
+206-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:18:18-75
+207
+208        <receiver
+208-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:20:9-26:20
+209            android:name="com.thingclips.smart.ble.bs.beacon.BeaconScanFilterReceiver"
+209-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:21:13-87
+210            android:exported="false" >
+210-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:22:13-37
+211            <intent-filter>
+211-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:23:13-25:29
+212                <action android:name="ACTION_SCAN_FILTER_RECEIVE" />
+212-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:24:17-69
+212-->[com.thingclips.smart:thingsmart-bluetooth:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b154d0c29a4eb69e59a7670c6fc1c8f6/transformed/thingsmart-bluetooth-6.11.1/AndroidManifest.xml:24:25-66
+213            </intent-filter>
+214        </receiver>
+215
+216        <service
+216-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:13:9-23:19
+217            android:name="com.thingclips.sdk.matter.discover.nsd.NsdResolveService"
+217-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:14:13-84
+218            android:exported="false"
+218-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:15:13-37
+219            android:process=":nsd_resolver"
+219-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:16:13-44
+220            android:stopWithTask="true" >
+220-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:17:13-40
+221            <intent-filter>
+221-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:18:13-22:29
+222                <action android:name="thing.intent.action.nsd" />
+222-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:19:17-66
+222-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:19:25-63
+223
+224                <category android:name="thing" />
+224-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:21:17-50
+224-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:21:27-47
+225            </intent-filter>
+226        </service>
+227        <service
+227-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:15:9-19:43
+228            android:name="com.thingclips.smart.android.hardware.service.DevTransferService"
+228-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:16:13-92
+229            android:exported="false"
+229-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:17:13-37
+230            android:process=":monitor"
+230-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:18:13-39
+231            android:stopWithTask="true" />
+231-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:19:13-40
+232        <service
+232-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:20:9-31:19
+233            android:name="com.thingclips.smart.android.hardware.service.GwBroadcastMonitorService"
+233-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:21:13-99
+234            android:exported="false"
+234-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:22:13-37
+235            android:label="UDPService"
+235-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:23:13-39
+236            android:process=":monitor"
+236-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:24:13-39
+237            android:stopWithTask="true" >
+237-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:25:13-40
+238            <intent-filter>
+238-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:26:13-30:29
+239                <action android:name="thing.intent.action.udp" />
+239-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:27:17-66
+239-->[com.thingclips.smart:thingsmart-hardware:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/ce2670b5cf5a7cf25f828343b0a8aa96/transformed/thingsmart-hardware-6.11.1/AndroidManifest.xml:27:25-63
+240
+241                <category android:name="thing" />
+241-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:21:17-50
+241-->[com.thingclips.smart:thingsmart-matterlib:6.11.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/08f68918670693a92386c53440340c9f/transformed/thingsmart-matterlib-6.11.1/AndroidManifest.xml:21:27-47
+242            </intent-filter>
+243        </service>
+244
+245        <meta-data
+245-->[com.facebook.soloader:soloader:0.12.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/88b2f673bf12c20241ec7b7a8e1afbaf/transformed/soloader-0.12.1/AndroidManifest.xml:12:9-14:37
+246            android:name="com.facebook.soloader.enabled"
+246-->[com.facebook.soloader:soloader:0.12.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/88b2f673bf12c20241ec7b7a8e1afbaf/transformed/soloader-0.12.1/AndroidManifest.xml:13:13-57
+247            android:value="false" />
+247-->[com.facebook.soloader:soloader:0.12.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/88b2f673bf12c20241ec7b7a8e1afbaf/transformed/soloader-0.12.1/AndroidManifest.xml:14:13-34
+248
+249        <activity
+249-->[com.thingclips.smart:thingsmart-activator-activation-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cf151aafe3d318e29bdc56522098eaaf/transformed/thingsmart-activator-activation-ui-6.8.1/AndroidManifest.xml:8:9-10:72
+250            android:name="com.thingclips.smart.activator.activation.ui.activity.ActivatorActivity"
+250-->[com.thingclips.smart:thingsmart-activator-activation-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cf151aafe3d318e29bdc56522098eaaf/transformed/thingsmart-activator-activation-ui-6.8.1/AndroidManifest.xml:9:13-99
+251            android:theme="@style/Theme.CustomDialog.Activity.NoAni" />
+251-->[com.thingclips.smart:thingsmart-activator-activation-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/cf151aafe3d318e29bdc56522098eaaf/transformed/thingsmart-activator-activation-ui-6.8.1/AndroidManifest.xml:10:13-69
+252        <activity
+252-->[com.thingclips.smart:thingsmart-thingpermission:6.4.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1121d4eb5637ff2e3ab6e14797809741/transformed/thingsmart-thingpermission-6.4.2/AndroidManifest.xml:10:9-14:66
+253            android:name="com.thingclips.utilscore.ui.AppSettingsDialogHolderActivity"
+253-->[com.thingclips.smart:thingsmart-thingpermission:6.4.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1121d4eb5637ff2e3ab6e14797809741/transformed/thingsmart-thingpermission-6.4.2/AndroidManifest.xml:11:13-87
+254            android:exported="false"
+254-->[com.thingclips.smart:thingsmart-thingpermission:6.4.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1121d4eb5637ff2e3ab6e14797809741/transformed/thingsmart-thingpermission-6.4.2/AndroidManifest.xml:12:13-37
+255            android:label=""
+255-->[com.thingclips.smart:thingsmart-thingpermission:6.4.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1121d4eb5637ff2e3ab6e14797809741/transformed/thingsmart-thingpermission-6.4.2/AndroidManifest.xml:13:13-29
+256            android:theme="@style/ThingPermission.Transparent" />
+256-->[com.thingclips.smart:thingsmart-thingpermission:6.4.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/1121d4eb5637ff2e3ab6e14797809741/transformed/thingsmart-thingpermission-6.4.2/AndroidManifest.xml:14:13-63
+257        <activity
+257-->[com.thingclips.smart:thingsmart-activator-input-wifi:6.9.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/020fbe9f018bf0501eeaba15323b026a/transformed/thingsmart-activator-input-wifi-6.9.0/AndroidManifest.xml:11:9-16:70
+258            android:name="com.thingclips.smart.activator.input.wifi.InputWifiActivity"
+258-->[com.thingclips.smart:thingsmart-activator-input-wifi:6.9.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/020fbe9f018bf0501eeaba15323b026a/transformed/thingsmart-activator-input-wifi-6.9.0/AndroidManifest.xml:12:13-87
+259            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize|navigation"
+259-->[com.thingclips.smart:thingsmart-activator-input-wifi:6.9.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/020fbe9f018bf0501eeaba15323b026a/transformed/thingsmart-activator-input-wifi-6.9.0/AndroidManifest.xml:13:13-117
+260            android:launchMode="singleTop"
+260-->[com.thingclips.smart:thingsmart-activator-input-wifi:6.9.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/020fbe9f018bf0501eeaba15323b026a/transformed/thingsmart-activator-input-wifi-6.9.0/AndroidManifest.xml:14:13-43
+261            android:theme="@style/Theme.CustomDialog.Activity.NoAni"
+261-->[com.thingclips.smart:thingsmart-activator-input-wifi:6.9.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/020fbe9f018bf0501eeaba15323b026a/transformed/thingsmart-activator-input-wifi-6.9.0/AndroidManifest.xml:15:13-69
+262            android:windowSoftInputMode="adjustResize|stateHidden" />
+262-->[com.thingclips.smart:thingsmart-activator-input-wifi:6.9.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/020fbe9f018bf0501eeaba15323b026a/transformed/thingsmart-activator-input-wifi-6.9.0/AndroidManifest.xml:16:13-67
+263        <activity
+263-->[com.thingclips.smart:thingsmart-activator-device-discover:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/83766517db1caf158c224c090c51f111/transformed/thingsmart-activator-device-discover-6.8.1/AndroidManifest.xml:11:9-14:73
+264            android:name="com.thingclips.smart.activator.device.discover.activity.ThingDeviceDiscoverActivity"
+264-->[com.thingclips.smart:thingsmart-activator-device-discover:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/83766517db1caf158c224c090c51f111/transformed/thingsmart-activator-device-discover-6.8.1/AndroidManifest.xml:12:13-111
+265            android:launchMode="singleTask"
+265-->[com.thingclips.smart:thingsmart-activator-device-discover:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/83766517db1caf158c224c090c51f111/transformed/thingsmart-activator-device-discover-6.8.1/AndroidManifest.xml:13:13-44
+266            android:theme="@style/Theme.CustomDialog.PopupBackground" />
+266-->[com.thingclips.smart:thingsmart-activator-device-discover:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/83766517db1caf158c224c090c51f111/transformed/thingsmart-activator-device-discover-6.8.1/AndroidManifest.xml:14:13-70
+267        <activity
+267-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:11:9-14:52
+268            android:name="com.thingclips.smart.activator.device.guide.ui.activity.DeviceMobileScanConfigActivity"
+268-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:12:13-114
+269            android:exported="false"
+269-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:13:13-37
+270            android:screenOrientation="portrait" />
+270-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:14:13-49
+271        <activity
+271-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:15:9-17:40
+272            android:name="com.thingclips.smart.activator.device.guide.ui.activity.CameraConfigHelpActivity"
+272-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:16:13-108
+273            android:exported="false" />
+273-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:17:13-37
+274        <activity
+274-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:18:9-21:52
+275            android:name="com.thingclips.smart.activator.device.guide.ui.activity.DeviceCameraConfigActivity"
+275-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:19:13-110
+276            android:exported="false"
+276-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:20:13-37
+277            android:screenOrientation="portrait" />
+277-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:21:13-49
+278        <activity
+278-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:22:9-25:52
+279            android:name="com.thingclips.smart.activator.device.guide.ui.activity.DeviceQRCodeConfigActivity"
+279-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:23:13-110
+280            android:exported="false"
+280-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:24:13-37
+281            android:screenOrientation="portrait" />
+281-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:25:13-49
+282        <activity
+282-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:26:9-30:71
+283            android:name="com.thingclips.smart.activator.device.guide.ui.activity.HotspotConnectActivity"
+283-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:27:13-106
+284            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize|navigation"
+284-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:28:13-117
+285            android:exported="false"
+285-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:29:13-37
+286            android:windowSoftInputMode="stateVisible|adjustResize" />
+286-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:30:13-68
+287        <activity
+287-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:31:9-33:40
+288            android:name="com.thingclips.smart.activator.device.guide.ui.activity.WifiAccessoryActivity"
+288-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:32:13-105
+289            android:exported="false" />
+289-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:33:13-37
+290        <activity
+290-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:34:9-36:40
+291            android:name="com.thingclips.smart.activator.device.guide.ui.activity.ConfigPlayVideoActivity"
+291-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:35:13-107
+292            android:exported="false" />
+292-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:36:13-37
+293        <activity
+293-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:37:9-41:52
+294            android:name="com.thingclips.smart.activator.device.guide.ui.activity.ActivatorResetActivity"
+294-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:38:13-106
+295            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize|navigation"
+295-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:39:13-117
+296            android:exported="false"
+296-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:40:13-37
+297            android:screenOrientation="portrait" />
+297-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:41:13-49
+298        <activity
+298-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:42:9-44:40
+299            android:name="com.thingclips.smart.activator.device.guide.ui.activity.RouterActivateActivity"
+299-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:43:13-106
+300            android:exported="false" />
+300-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:44:13-37
+301        <activity
+301-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:45:9-47:40
+302            android:name="com.thingclips.smart.activator.device.guide.ui.activity.ZigbeeInstallCodeGuideActivity"
+302-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:46:13-114
+303            android:exported="false" />
+303-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:47:13-37
+304        <activity
+304-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:48:9-51:76
+305            android:name="com.thingclips.smart.activator.device.guide.ui.activity.AssistGuideActivity"
+305-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:49:13-103
+306            android:exported="false"
+306-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:50:13-37
+307            android:theme="@style/Theme.CustomDialog.Activity.NoAni.New" />
+307-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:51:13-73
+308        <activity
+308-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:52:9-55:76
+309            android:name="com.thingclips.smart.activator.device.guide.ui.activity.CheckBoxDetailActivity"
+309-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:53:13-106
+310            android:exported="false"
+310-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:54:13-37
+311            android:theme="@style/Theme.CustomDialog.Activity.NoAni.New" />
+311-->[com.thingclips.smart:thingsmart-activator-device-guide:6.11.5.3] /Users/vitornovais/.gradle/caches/9.0.0/transforms/149ef6a4d80c1a4f61a4889ee32caf82/transformed/thingsmart-activator-device-guide-6.11.5.3/AndroidManifest.xml:55:13-73
+312        <activity
+312-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:18:9-22:52
+313            android:name="com.thingclips.smart.activator.home.entrance.activity.ActivatorHomeActivity"
+313-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:19:13-103
+314            android:exported="false"
+314-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:20:13-37
+315            android:launchMode="singleTask"
+315-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:21:13-44
+316            android:screenOrientation="portrait" />
+316-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:22:13-49
+317        <activity
+317-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:23:9-27:72
+318            android:name="com.thingclips.smart.activator.home.entrance.devicelist.ui.DeviceConfigGuideActivity"
+318-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:24:13-112
+319            android:exported="false"
+319-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:25:13-37
+320            android:screenOrientation="portrait"
+320-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:26:13-49
+321            android:theme="@style/Theme.CustomDialog.Activity.NoAni" />
+321-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:27:13-69
+322        <activity
+322-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:28:9-38:20
+323            android:name="com.thingclips.smart.activator.home.entrance.activity.NFCGuideActivity"
+323-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:29:13-98
+324            android:exported="true" >
+324-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:30:13-36
+325            <intent-filter>
+325-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:31:13-37:29
+326                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+326-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:32:17-77
+326-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:32:25-74
+327
+328                <category android:name="android.intent.category.DEFAULT" />
+328-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:34:17-76
+328-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:34:27-73
+329
+330                <data android:scheme="https" />
+330-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:36:17-48
+330-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:36:23-45
+331            </intent-filter>
+332        </activity>
+333        <activity
+333-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:10:9-14:52
+334            android:name="com.thingclips.smart.activator.search.result.ui.SearchResultActivity"
+334-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:11:13-96
+335            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize|navigation"
+335-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:12:13-117
+336            android:launchMode="singleTask"
+336-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:13:13-44
+337            android:screenOrientation="portrait" />
+337-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:14:13-49
+338        <activity
+338-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:15:9-20:58
+339            android:name="com.thingclips.smart.activator.search.result.room.SubDeviceSelectRoomActivity"
+339-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:16:13-105
+340            android:configChanges="orientation|keyboardHidden"
+340-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:17:13-63
+341            android:exported="false"
+341-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:18:13-37
+342            android:screenOrientation="portrait"
+342-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:19:13-49
+343            android:windowSoftInputMode="adjustResize" />
+343-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:20:13-55
+344        <activity
+344-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:21:9-25:70
+345            android:name="com.thingclips.smart.activator.search.result.ui.BleWiredWifiChooseTypeActivity"
+345-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:22:13-106
+346            android:launchMode="singleTop"
+346-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:23:13-43
+347            android:theme="@style/Theme.CustomDialog.Activity.NoAni"
+347-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:24:13-69
+348            android:windowSoftInputMode="adjustResize|stateHidden" /> <!-- <provider -->
+348-->[com.thingclips.smart:thingsmart-activator-search-result:6.10.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/3ca4ea69b357a99b6151b2223dc8a2b8/transformed/thingsmart-activator-search-result-6.10.2/AndroidManifest.xml:25:13-67
+349        <!-- android:name=".utils.provider.ImagePickerContentProvider" -->
+350        <!-- android:authorities="${applicationId}.hybrid.imageCrop" -->
+351        <!-- android:enabled="true" -->
+352        <!-- android:exported="false" /> -->
+353        <activity
+353-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:19:9-24:58
+354            android:name="com.thingclips.smart.jsbridge.base.webview.WebViewActivity"
+354-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:20:13-86
+355            android:configChanges="orientation|keyboardHidden|screenSize"
+355-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:21:13-74
+356            android:exported="false"
+356-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:22:13-37
+357            android:screenOrientation="portrait"
+357-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:23:13-49
+358            android:windowSoftInputMode="adjustResize" />
+358-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:24:13-55
+359        <activity
+359-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:25:9-27:52
+360            android:name="com.thingclips.smart.jsbridge.base.webview.WebInterceptActivity"
+360-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:26:13-91
+361            android:screenOrientation="portrait" />
+361-->[com.thingclips.smart:thingsmart-webcontainer:6.9.2] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b74b699eef2fd06cb0a55507e4a0f1f5/transformed/thingsmart-webcontainer-6.9.2/AndroidManifest.xml:27:13-49
+362        <activity
+362-->[com.thingclips.smart:thingsmart-appshell:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2693137da51a566dc9227b9fcbb58ac0/transformed/thingsmart-appshell-6.4.0/AndroidManifest.xml:8:9-14:55
+363            android:name="com.thingclips.smart.appshell.activity.AppShellActivity"
+363-->[com.thingclips.smart:thingsmart-appshell:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2693137da51a566dc9227b9fcbb58ac0/transformed/thingsmart-appshell-6.4.0/AndroidManifest.xml:9:13-83
+364            android:configChanges="orientation|keyboardHidden"
+364-->[com.thingclips.smart:thingsmart-appshell:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2693137da51a566dc9227b9fcbb58ac0/transformed/thingsmart-appshell-6.4.0/AndroidManifest.xml:10:13-63
+365            android:exported="false"
+365-->[com.thingclips.smart:thingsmart-appshell:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2693137da51a566dc9227b9fcbb58ac0/transformed/thingsmart-appshell-6.4.0/AndroidManifest.xml:11:13-37
+366            android:launchMode="singleTask"
+366-->[com.thingclips.smart:thingsmart-appshell:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2693137da51a566dc9227b9fcbb58ac0/transformed/thingsmart-appshell-6.4.0/AndroidManifest.xml:12:13-44
+367            android:screenOrientation="portrait"
+367-->[com.thingclips.smart:thingsmart-appshell:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2693137da51a566dc9227b9fcbb58ac0/transformed/thingsmart-appshell-6.4.0/AndroidManifest.xml:13:13-49
+368            android:windowSoftInputMode="adjustPan" />
+368-->[com.thingclips.smart:thingsmart-appshell:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/2693137da51a566dc9227b9fcbb58ac0/transformed/thingsmart-appshell-6.4.0/AndroidManifest.xml:14:13-52
+369
+370        <provider
+370-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:10:9-18:20
+371            android:name="com.thingclips.commonFileProvider.ThingUniFileProvider"
+371-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:11:13-82
+372            android:authorities="com.syllent.connectdev.provider"
+372-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:12:13-60
+373            android:exported="false"
+373-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:13:13-37
+374            android:grantUriPermissions="true" >
+374-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:14:13-47
+375            <meta-data
+375-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:15:13-17:68
+376                android:name="android.support.FILE_PROVIDER_PATHS"
+376-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:16:17-67
+377                android:resource="@xml/thing_uni_provider_paths" />
+377-->[com.thingclips.smart:thingsmart-ThingFileProvider:1.0.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/f452a62f9153d2117afebe291137af3c/transformed/thingsmart-ThingFileProvider-1.0.1/AndroidManifest.xml:17:17-65
+378        </provider>
+379
+380        <activity
+380-->[com.thingclips.smart:thingsmart-picture:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/4d2bdeb0ccc653969dc046b993af4ea8/transformed/thingsmart-picture-6.4.0/AndroidManifest.xml:10:9-14:55
+381            android:name="com.thingclips.smart.multimedia.crop.CropActivity"
+381-->[com.thingclips.smart:thingsmart-picture:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/4d2bdeb0ccc653969dc046b993af4ea8/transformed/thingsmart-picture-6.4.0/AndroidManifest.xml:11:13-77
+382            android:configChanges="orientation|keyboardHidden"
+382-->[com.thingclips.smart:thingsmart-picture:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/4d2bdeb0ccc653969dc046b993af4ea8/transformed/thingsmart-picture-6.4.0/AndroidManifest.xml:12:13-63
+383            android:screenOrientation="portrait"
+383-->[com.thingclips.smart:thingsmart-picture:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/4d2bdeb0ccc653969dc046b993af4ea8/transformed/thingsmart-picture-6.4.0/AndroidManifest.xml:13:13-49
+384            android:windowSoftInputMode="adjustPan" />
+384-->[com.thingclips.smart:thingsmart-picture:6.4.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/4d2bdeb0ccc653969dc046b993af4ea8/transformed/thingsmart-picture-6.4.0/AndroidManifest.xml:14:13-52
+385        <activity
+385-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:11:9-20:20
+386            android:name="com.thingclips.smart.activator.matter.ui.ui.MatterDeviceGuideActivity"
+386-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:12:13-97
+387            android:exported="true"
+387-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:13:13-36
+388            android:launchMode="singleTask" >
+388-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:14:13-44
+389            <intent-filter>
+389-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:15:13-19:29
+390                <action android:name="com.google.android.gms.home.matter.ACTION_COMMISSION_DEVICE" />
+390-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:16:17-102
+390-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:16:25-99
+391
+392                <category android:name="android.intent.category.DEFAULT" />
+392-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:34:17-76
+392-->[com.thingclips.smart:thingsmart-activator-home-entrance:6.10.4] /Users/vitornovais/.gradle/caches/9.0.0/transforms/b2d84355b65c42c7535c92a95fd25dc2/transformed/thingsmart-activator-home-entrance-6.10.4/AndroidManifest.xml:34:27-73
+393            </intent-filter>
+394        </activity>
+395        <activity
+395-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:21:9-23:40
+396            android:name="com.thingclips.smart.activator.matter.ui.ui.InputManualCodeActivity"
+396-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:22:13-95
+397            android:exported="false" />
+397-->[com.thingclips.smart:thingsmart-activator-matter-ui:6.8.1] /Users/vitornovais/.gradle/caches/9.0.0/transforms/d8ce94ea51eab5710aa83e8aba39cc30/transformed/thingsmart-activator-matter-ui-6.8.1/AndroidManifest.xml:23:13-37
+398        <activity
+398-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:11:9-13:67
+399            android:name="com.thingclips.smart.activator.panel.search.lightning.activity.LightningDeviceBindActivity"
+399-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:12:13-118
+400            android:theme="@style/Theme.CustomDialog.Activity3" />
+400-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:13:13-64
+401        <activity
+401-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:14:9-17:52
+402            android:name="com.thingclips.smart.activator.panel.search.lightning.activity.ScanConfigFindDeviceActivity"
+402-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:15:13-119
+403            android:exported="false"
+403-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:16:13-37
+404            android:screenOrientation="portrait" />
+404-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:17:13-49
+405        <activity
+405-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:18:9-21:52
+406            android:name="com.thingclips.smart.activator.panel.search.lightning.activity.DeviceLightningConfigActivity"
+406-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:19:13-120
+407            android:exported="false"
+407-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:20:13-37
+408            android:screenOrientation="portrait" />
+408-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:21:13-49
+409        <activity
+409-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:22:9-28:58
+410            android:name="com.thingclips.smart.activator.panel.search.sub.search.SubDeviceConfigSearchActivity"
+410-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:23:13-112
+411            android:configChanges="orientation|keyboardHidden"
+411-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:24:13-63
+412            android:exported="false"
+412-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:25:13-37
+413            android:launchMode="singleTask"
+413-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:26:13-44
+414            android:screenOrientation="portrait"
+414-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:27:13-49
+415            android:windowSoftInputMode="adjustResize" />
+415-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:28:13-55
+416        <activity
+416-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:29:9-33:52
+417            android:name="com.thingclips.smart.activator.panel.search.sub.help.SubDeviceConfigHelpListActivity"
+417-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:30:13-112
+418            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize|navigation"
+418-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:31:13-117
+419            android:exported="false"
+419-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:32:13-37
+420            android:screenOrientation="portrait" />
+420-->[com.thingclips.smart:thingsmart-activator-panel-search:6.11.5.0] /Users/vitornovais/.gradle/caches/9.0.0/transforms/0c1daf5feb5065eedee144234fa8eeab/transformed/thingsmart-activator-panel-search-6.11.5.0/AndroidManifest.xml:33:13-49
+421    </application>
+422
+423</manifest>

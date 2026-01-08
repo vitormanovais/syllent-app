@@ -1,0 +1,1 @@
+{"moduleMap":{"com.thingclips.smart.activator.home.entrance.ActivatorEntranceApp":["config_device","config_device_home","scan_dev_config","device_scan_add","scan_add_virtual_device","scan_gprs_dev_config","scan_parse_qrcode_device_bind","device_gw_sub_config","device_offline_reconnect","device_net_conn_multi_ver"]}}

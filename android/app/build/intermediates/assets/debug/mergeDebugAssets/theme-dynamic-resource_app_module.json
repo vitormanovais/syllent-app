@@ -1,0 +1,1 @@
+{"serviceMap":{"com.thingclips.smart.theme.dynamic.resource.api.AbsThemeDynamicResourceService":"com.thingclips.smart.theme.dynamic.resource.ThemeDynamicResourceServiceImpl","com.thingclips.android.dynamic_resource_api.AbsThingResourceService":"com.thingclips.smart.theme.dynamic.resource.ThingResourceServiceImpl"}}

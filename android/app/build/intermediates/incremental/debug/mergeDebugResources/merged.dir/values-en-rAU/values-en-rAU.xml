@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2">
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Navigate home"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Navigate up"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"More options"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Done"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"See all"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Choose an app"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"OFF"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"ON"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"delete"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Function+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"space"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menu+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Search…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Clear query"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Search query"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Search"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Submit query"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Voice search"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Share with"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Share with <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Collapse"</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Answer"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Video"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Decline"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Hang up"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Incoming call"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"On-going call"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Screening an incoming call"</string>
+    <string name="diyhome_adv_card_ai_buds_face_to_face">Conversation Mode</string>
+    <string name="diyhome_adv_card_ai_buds_living_record">Live Recording</string>
+    <string name="diyhome_adv_card_ai_buds_realtime_record">Simultaneous Interpretation</string>
+    <string name="diyhome_adv_card_ai_buds_title">AI Note and Translation</string>
+    <string name="diyhome_adv_card_ai_buds_transcription">Real-time Transcription</string>
+    <string name="earphone_face_to_face_translation">New Conversation Translation</string>
+    <string name="earphone_live_recording">New Live Recording</string>
+    <string name="earphone_match_ear_name_failed">Your headphones were not detected. Please search for and connect your headphones in the phone settings, then try again.</string>
+    <string name="earphone_no_bt_devices">You haven’t connected any headphones. Please search for and connect your headphones in the phone settings, then try again.</string>
+    <string name="earphone_phone_recording">New Live Recording</string>
+    <string name="light_batch_management">Lamp Batch Settings</string>
+    <string name="light_device_offline">Some devices disconnect cloud</string>
+    <string name="light_dim_offline_device_desc">Please ensure that the device signal is good.</string>
+    <string name="light_dim_offline_device_title">Abnormal equipment:%sone</string>
+    <string name="light_room_device_empty_tip">You can click on the top right corner to add the desired device</string>
+    <string name="light_room_presets_title">The preset scenario will automatically take effect after the device configuration is completed.</string>
+    <string name="light_scene_add_preset">Add preset scenes</string>
+    <string name="light_scene_add_text">Add preset scenes</string>
+    <string name="light_scene_choose_city">Select City</string>
+    <string name="light_scene_dim_bright_add">＋</string>
+    <string name="light_scene_dim_hue_add">＋</string>
+    <string name="light_scene_dim_saturation">Saturation step</string>
+    <string name="light_scene_dim_temp_add">＋</string>
+    <string name="light_scene_distributed_preview_title">Preview Note</string>
+    <string name="light_scene_error_button_to_manage">Manage</string>
+    <string name="light_scene_latitude">Latitude</string>
+    <string name="light_scene_local_cloud_setting">Local and Cloud Settings (Lab Feature)</string>
+    <string name="light_scene_longitude">Longitude</string>
+    <string name="light_scene_reset">Resetting</string>
+    <string name="light_scene_reset_tip">Are you sure you want to reset the biological rhythm?</string>
+    <string name="light_scene_rhythm_custom_mode">Custom</string>
+    <string name="light_scene_rhythm_default_city">Beijing</string>
+    <string name="light_scene_rhythm_default_country">China</string>
+    <string name="light_scene_rhythm_default_lat">39.92</string>
+    <string name="light_scene_rhythm_default_lon">116.42</string>
+    <string name="light_scene_saturation_add">＋</string>
+    <string name="light_scene_type_distributed_bluetooth">Distributed scene (Bluetooth)</string>
+    <string name="light_scene_type_distributed_zigbee">Distributed scene (ZigBee)</string>
+    <string name="light_scene_type_distributed_zigbee_my">Distributed scene (ZigBee)</string>
+    <string name="light_scene_type_local_mesh">Mobile phone direct Bluetooth equipment</string>
+    <string name="light_scene_type_preset">Preset Scene</string>
+    <string name="light_scene_what_is_distributed_zigbee">What is a distributed scene (ZigBee)</string>
+    <string name="light_sigmesh_no_gateway_open">Mobile phone direct Bluetooth equipment</string>
+    <string msgid="6301633601645100427" name="nav_app_bar_navigate_up_description">"Navigate up"</string>
+    <string msgid="7456070600745802113" name="nav_app_bar_open_drawer_description">"Open navigation drawer"</string>
+    <string name="scene_today">Today</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Search"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="thing_light_rhythm_default_mode_name2">Sunrise</string>
+    <string name="thing_light_rhythm_default_mode_name4">Sunset</string>
+    <string name="thing_light_rhythm_scene_default_name">New Rhythm</string>
+    <string name="thing_light_scene_diy_scene_desc">Customize the status of each light, and the light will present the overall effect according to the configuration</string>
+    <string name="thing_light_scene_dynamic_scene">Dynamic Scene</string>
+    <string name="thing_light_scene_music_scene">Rhythmic Scene</string>
+    <string name="thing_light_scene_music_type">Rhythmic</string>
+    <string name="thing_light_scene_network_is_lan">Better effect under LAN</string>
+    <string name="thing_light_turn_off_lights_tips">Preview Note</string>
+    <string name="thing_room_dining_room">Dining Room</string>
+    <string name="thing_room_living_room">Living Room</string>
+    <string name="thing_room_master_bedroom">Master Bedroom</string>
+    <string name="thing_room_study_room">Study Room</string>
+</resources>

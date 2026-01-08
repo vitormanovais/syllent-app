@@ -1,0 +1,1 @@
+{"serviceMap":{"com.thingclips.smart.theme.api.AbsThemeService":"com.thingclips.smart.theme.ThemeServiceImpl"},"PIPE_LINE_APPLICATION_SYNC":[{"name":"com.thingclips.smart.theme.core.ThemeSyncPipeLine","priority":0}],"PIPE_LINE_DEPS":{"com.thingclips.smart.theme.core.ThemeSyncPipeLine":["com.thingclips.smart.home.theme.HomeThemePipeline"]}}
